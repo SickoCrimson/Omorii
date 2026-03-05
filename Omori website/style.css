@@ -1,0 +1,96 @@
+/* 1. Reset and Background */
+body {
+    body {
+    background-color: white;
+    /* This replaces the boring arrow with a custom icon! */
+    cursor: url('/Images/mouse.jpg'), auto;
+}
+
+/* Make it change to a 'pointing' hand when hovering over links */
+a:hover {
+    cursor: url('/Images/mouse2.jpg'), pointer;
+}
+    background-color: white;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    cursor: crosshair;
+}
+
+/* 2. The Lightbulb position */
+.music-container {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    text-align: center;
+}
+
+#bulb {
+    width: 50px;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: 0.3s;
+}
+
+/* 3. The Title */
+.title {
+    font-size: 3rem;
+    margin-bottom: 50px;
+}
+
+/* 4. The Menu Layout */
+.menu-container {
+    display: flex;
+    gap: 40px; /* Space between icons */
+}
+
+.link-box {
+    text-decoration: none; /* Removes the blue underline from links */
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.link-box img {
+    width: 80px; /* Adjust size of your icons */
+    image-rendering: pixelated; /* Keeps pixel art sharp! */
+}
+
+/* 5. The "Floating" Animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.float-1 { animation: float 3s ease-in-out infinite; }
+.float-2 { animation: float 3.5s ease-in-out infinite; } /* Different speeds make it feel more organic */
+.float-3 { animation: float 2.8s ease-in-out infinite; }
+.float-4 { animation: float 2.5s ease-in-out infinite; }
+
+.link-box {
+    transition: transform 0.2s ease; /* Makes the growth smooth */
+}
+
+.link-box:hover {
+    transform: scale(1.2); /* Makes the icon 20% bigger on hover */
+    filter: brightness(1.2); /* Makes it look like it's "glowing" slightly */
+}
+
+/* Optional: Make the text appear only when hovering */
+.link-box span {
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.link-box:hover span {
+    opacity: 1;
+}
+
+
+
